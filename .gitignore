@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# NOTE: model/ is intentionally NOT ignored -- the trained model is small
+# (~60KB) and is meant to be committed so the app works with zero external
+# dependencies at deploy time.
