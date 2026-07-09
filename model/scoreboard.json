@@ -1,0 +1,9 @@
+{
+  "round1_accuracy": 1.0,
+  "round1_fooled_by_attack": 0.6125,
+  "round2_accuracy": 1.0,
+  "round2_fooled_same_attack": 0.0,
+  "round2_fooled_fresh_attack": 0.8125,
+  "false_positives_in_test": 0,
+  "human_test_count": 70
+}
